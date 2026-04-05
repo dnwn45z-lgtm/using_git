@@ -2,9 +2,30 @@
 #include "operation.h"
 
 int main() {
-  print("Calculator Program\n");
-  print("1. add\n");
-  print("2. sub\n");
-  print("3. mul\n");
-  print("4. div\n");
+  printf("Calculator Program: Funny program!\n");
+  printf("1. add\n");
+  printf("2. sub\n");
+  printf("3. mul\n");
+  printf("4. div\n");
+
+  int i;
+  printf("select option: ");
+  scanf("%d", &i);
+  switch(i) {
+    case 1:
+      add();
+      break;
+    case 2:
+      sub();
+      break;
+    case 3:
+      mul();
+      break;
+    case 4:
+      div();
+      break;
+    default:
+      printf("wrong number..");
+  }
+  printf("Have a nice day!");
 }
