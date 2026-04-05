@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include "operation.h"
 
 int main() {
   print("Calculator Program\n");
